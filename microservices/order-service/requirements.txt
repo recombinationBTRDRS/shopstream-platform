@@ -1,0 +1,5 @@
+FastAPI 0.104+
+SQLAlchemy 2.0 (async)
+Celery (background tasks)
+Stripe (payments)
+aioredis (cart, locks)

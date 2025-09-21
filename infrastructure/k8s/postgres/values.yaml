@@ -1,0 +1,13 @@
+auth:
+  username: dev
+  password: devpass
+  database: shopstream
+
+primary:
+  persistence:
+    enabled: true
+    size: 1Gi
+    storageClass: standard
+
+service:
+  port: 5432

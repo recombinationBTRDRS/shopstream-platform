@@ -1,0 +1,14 @@
+auth:
+  enabled: false # або true, якщо хочеш пароль
+
+master:
+  persistence:
+    enabled: true
+    size: 512Mi
+    storageClass: standard
+
+replica:
+  replicaCount: 0
+
+service:
+  port: 6379

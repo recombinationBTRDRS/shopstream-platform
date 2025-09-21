@@ -1,0 +1,16 @@
+replicaCount: 1
+
+image:
+  repository: your-dockerhub/user-service
+  tag: latest
+  pullPolicy: IfNotPresent
+
+service:
+  type: ClusterIP
+  port: 8000
+
+env:
+  JWT_ISSUER: shopstream-user-service
+  JWT_AUDIENCE: shopstream-clients
+  DATABASE_URL: postgres://user:pass@postgres:5432/user_db
+  REDIS_URL: redis://redis:6379

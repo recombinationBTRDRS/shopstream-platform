@@ -1,0 +1,17 @@
+auth:
+  username: dev
+  password: devpass
+
+replicaCount: 1
+
+service:
+  type: ClusterIP
+  port: 5672
+
+resources:
+  requests:
+    memory: 256Mi
+    cpu: 100m
+  limits:
+    memory: 512Mi
+    cpu: 200m

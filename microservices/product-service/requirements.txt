@@ -1,0 +1,6 @@
+FastAPI 0.104+
+SQLAlchemy 2.0 (async)
+Elasticsearch 8+ (пошук)
+aiofiles (файли)
+Pillow (обробка зображень)
+aioredis (кеш)

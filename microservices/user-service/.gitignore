@@ -1,0 +1,8 @@
+# microservices/user-service/.gitignore
+.env
+__pycache__/
+*.pyc
+*.sqlite3
+venv/
+.idea/
+.vscode/
